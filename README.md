@@ -16,9 +16,15 @@ Fill a brief description of this experiment here
 <b> Email id|     <b>  
 <b> Department |  
 
-### Contributors List
+EMPTY
+<!-- Remove all lines above this line before making changes to the file -->
+### Subject Matter Experts
+| SNo. | Name | Email | Institute | ID |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | Utsav Bharadwaj | bharadwaj07utsav@gmail.com | Dayalbagh Educational Institute | Student |
 
-SrNo | Name | Faculty or Student | Department| Institute | Email id
-:--|:--|:--|:--|:--|:--|
-1 | . | . | . | . | .
-2 | . | . | . | . | .
+### Developers
+| SNo. | Name | Email | Institute | ID |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | Vivank Tyagi | tyagivivank1@gmail.com | Dayalbagh Educational Institute | Student |
+| 2 | Yuvraj Jain | yuvraj@gmail.com | Dayalbagh Educational Institute | Student |
